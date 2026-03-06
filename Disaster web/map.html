@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Disaster Alert Map</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">DPRO.sys</div>
+
+<nav>
+
+<a href="index.html">Dashboard</a>
+<a href="phases.html">Phases</a>
+<a href="analytics.html">Analytics</a>
+<a class="active" href="map.html">Alert Map</a>
+
+</nav>
+
+</header>
+
+
+<div class="page">
+
+<h1>Disaster Alert Map</h1>
+
+<p class="subtitle">Monitor disaster locations in real time</p>
+<div class="live-alerts">
+
+<h3>🚨 Live Disaster Alerts</h3>
+
+<div id="liveTime"></div>
+
+<ul id="alertList"></ul>
+
+</div>
+
+<div class="map-controls">
+
+<input type="text" id="disasterName" placeholder="Disaster Name">
+
+<input type="number" id="lat" placeholder="Latitude">
+
+<input type="number" id="lng" placeholder="Longitude">
+
+<select id="severity">
+
+<option value="low">Low</option>
+<option value="medium">Medium</option>
+<option value="high">High</option>
+
+</select>
+
+<button onclick="addDisaster()">Add Alert</button>
+
+</div>
+
+
+<div id="map"></div>
+
+</div>
+
+
+<script src="map.js"></script>
+<script src="alerts.js"></script>
+<button onclick="addDisaster()">Add Alert</button>
+
+<button onclick="centerIndia()">Center Map</button>
+
+</body>
+
+</html>

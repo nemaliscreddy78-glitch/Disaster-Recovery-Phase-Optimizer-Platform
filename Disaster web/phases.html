@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Recovery Phases</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">DPRO.sys</div>
+
+<nav>
+
+<a href="index.html">Dashboard</a>
+<a class="active" href="phases.html">Phases</a>
+<a href="analytics.html">Analytics</a>
+<a href="map.html">Alert Map</a>
+
+</nav>
+
+</header>
+
+
+<div class="page">
+
+<h1>Recovery Phase Optimizer</h1>
+<p class="subtitle">Plan disaster recovery phases efficiently</p>
+
+
+<!-- PHASE INPUT -->
+
+<div class="form-section">
+
+<input type="text" id="phaseName" placeholder="Phase Name">
+
+<input type="number" id="recoveryTime" placeholder="Recovery Time (hrs)">
+
+<input type="number" id="priority" placeholder="Priority (1-10)">
+
+<button onclick="addPhase()">Add Phase</button>
+
+<button onclick="optimizePhases()">Optimize</button>
+
+<button onclick="clearPhases()" class="clear-btn">Clear All</button>
+
+</div>
+
+
+<!-- PHASE LIST -->
+
+<div class="phase-container">
+
+<h2>Optimized Phases</h2>
+
+<ul id="result"></ul>
+
+<p id="totalTime"></p>
+
+</div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

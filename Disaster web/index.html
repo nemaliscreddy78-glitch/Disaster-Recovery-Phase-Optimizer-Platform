@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Disaster Recovery Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header class="navbar">
+
+<div class="logo">DPRO.sys</div>
+
+<nav>
+<a class="active" href="index.html">Dashboard</a>
+<a href="phases.html">Phases</a>
+<a href="analytics.html">Analytics</a>
+<a href="map.html">Alert Map</a>
+</nav>
+
+</header>
+
+
+<div class="page">
+
+<h1>Disaster Recovery Dashboard</h1>
+<p class="subtitle">Real-time monitoring of recovery operations</p>
+
+
+<!-- STAT CARDS -->
+
+<div class="stats">
+
+<div class="card">
+<h2 id="totalPhases">0</h2>
+<p>Total Phases</p>
+</div>
+
+<div class="card">
+<h2 id="criticalPhases">0</h2>
+<p>Critical Priority</p>
+</div>
+
+<div class="card">
+<h2 id="totalTime">0 hrs</h2>
+<p>Total Recovery Time</p>
+</div>
+
+<div class="card">
+<h2 id="progress">0%</h2>
+<p>Recovery Progress</p>
+</div>
+
+<div class="card">
+<h2 id="totalDisasters">0</h2>
+<p>Active Disasters</p>
+</div>
+
+</div>
+
+
+<div class="live-alerts">
+
+<h3>🚨 Live Disaster Alerts</h3>
+
+<div id="liveTime"></div>
+
+<ul id="alertList"></ul>
+
+</div>
+
+<!-- ACTIVITY -->
+
+<div class="activity">
+
+<h2>Recent Recovery Activity</h2>
+
+<ul id="activityLog">
+
+<li>Emergency response activated</li>
+<li>Damage assessment started</li>
+<li>Temporary shelters deployed</li>
+
+</ul>
+
+</div>
+
+</div>
+
+<script src="dashboard.js"></script>
+<script src="alerts.js"></script>
+
+</body>
+</html>
